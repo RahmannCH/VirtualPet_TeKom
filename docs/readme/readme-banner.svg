@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" role="img" aria-label="Banner Virtual Pet DFA">
+  <rect width="1600" height="640" fill="#0c4a6e"/>
+  <path d="M980 400 Q1180 220 1460 330 Q1240 430 980 400 Z" fill="#7dd3fc" opacity="0.9"/><polygon points="1180,300 1260,170 1330,310" fill="#fda4af"/><circle cx="1380" cy="330" r="14" fill="#0f172a"/>
+  <text x="110" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="104" font-weight="700" fill="#f8fafc">Virtual Pet DFA</text>
+  <text x="114" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="42" fill="#7dd3fc">Hiu mahasiswa, tujuh state</text>
+</svg>
